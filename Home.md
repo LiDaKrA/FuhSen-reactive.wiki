@@ -16,6 +16,7 @@ FuhSen uses Linked Data as a core technology. Therefore, FuhSen uses the OntoFuh
 
 ## 2. FuhSen reusability
 
-### 2.1. Adding a new data source.
-### 2.2. Replacing a micro-task service.
-### 2.3. Adding a micro-task service,
+### 2.1. Replacing the User Interface.
+### 2.2. Replacing the Knowledge Domain.
+### 2.3. Adding/Changing/Removing a micro-task service.
+### 2.4. Add/Removing a data source.
