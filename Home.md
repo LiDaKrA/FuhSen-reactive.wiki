@@ -1,4 +1,4 @@
-# Welcome to the FuhSen-reactive wiki!
+# Welcome to the FuhSen wiki!
 
 This wiki contains detailed information about the architecture and design of FuhSen as well as useful information to contribute, reuse and extend the engine.
 
