@@ -3,6 +3,10 @@
 This wiki contains detailed information about the architecture and design of FuhSen as well as useful information to contribute, reuse and extend the engine.
 
 ## 1. FuhSen architecture
+As the image below shows, FuhSen implements a three-layer architecture: a) A faceted browsing UI. b) An RDFbased
+search engine and c) An RDF wrapper layer.
+
+FuhSen uses Linked Data as a core technology. Therefore, FuhSen uses the OntoFuhSen vocabulary in all the three layers. Exploiting the advantages of Linked Data technologies.
 
 ### 1.1. Faceted Browsing UI.
 ### 1.2. RDF-based Search Engine.
