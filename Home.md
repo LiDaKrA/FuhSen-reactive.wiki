@@ -3,8 +3,8 @@
 This wiki contains detailed information about the architecture and design of FuhSen as well as useful information to contribute, reuse and extend the engine.
 
 ## 1. FuhSen architecture
-As the image below shows, FuhSen implements a three-layer architecture: a) A faceted browsing UI. b) An RDFbased
-search engine and c) An RDF wrapper layer.
+As the image below shows, FuhSen implements a three-layer architecture: a) A faceted browsing UI. b) An RDF-based
+search engine and c) An RDF-wrapper layer.
 
 ![FuhSen 's architecture](https://cloud.githubusercontent.com/assets/4923203/15185235/476ab1c8-1766-11e6-8336-85c839f233d9.png)
 
