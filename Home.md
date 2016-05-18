@@ -13,6 +13,9 @@ FuhSen uses Linked Data as a core technology. Therefore, FuhSen uses the OntoFuh
 ### 1.1. Faceted Browsing UI.
 ### 1.2. RDF-based Search Engine.
 ### 1.3. RDF Wrappers.
+This layer contains a collection of RDF-Wrapper classes that connects to the data sources connected to FuhSen, Each RDF-Wrapper send the keyword query to the data source search service and transform the results into OntoFuhSen vocabulary.
+
+[Read more..](/LiDaKrA/FuhSen-reactive/wiki/RDF-Wrappers)
 
 ## 2. FuhSen reusability
 
