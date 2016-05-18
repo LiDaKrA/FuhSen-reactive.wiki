@@ -1,4 +1,6 @@
 # RDF Wrappers
-Under construction...
+This layer contains a collection of RDF-Wrapper classes that connects to the data sources connected to FuhSen, Each RDF-Wrapper send the keyword query to the data source search service and transform the results into OntoFuhSen vocabulary.
 
-![Under Contruction](https://cloud.githubusercontent.com/assets/4923203/15186225/323f9ed6-176a-11e6-9538-39e25e1d269d.jpg)
+The following diagram shows the main Traits and Classes of this layer.
+
+![fuhsen_wrappers](https://cloud.githubusercontent.com/assets/4923203/15373811/50716a64-1d15-11e6-8d42-e1aa85db2a79.png)
