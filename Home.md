@@ -41,4 +41,4 @@ Coming soon...
 
 ### 2.4. Add/Removing a data source.
 The most basic scenario to extend FuhSen search engine is to add a new data source to the federation. This can be easily done following the steps 
-[Read more..](/LiDaKrA/FuhSen-reactive/wiki/Add-Removing-a-data-source)
+[here.](/LiDaKrA/FuhSen-reactive/wiki/Add-Removing-a-data-source)
