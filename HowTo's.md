@@ -8,3 +8,15 @@
 6. Click on ENABLE.
 
 You are ready to use the Google Plus REST API.
+
+##  How to get a Google Knowledge Graph API key: 
+
+Once you have a key for the Google PLus API (or any other Google API) just enabling more API's on the same key is enough, not need to create more keys.
+
+To enable the API you want:
+
+1. Go to the [Google Developers Console](https://console.developers.google.com/flows/enableapi?apiid=maps_backend,geocoding_backend,directions_backend,distance_matrix_backend,elevation_backend&keyType=CLIENT_SIDE&reusekey=true).
+2. Go to _Overview_ page and search the API you need, in this case: Knowledge graph.
+3. Click on ENABLE.
+
+You are ready to use the Google Knowledge Graph API with the same key you created initially.
