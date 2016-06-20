@@ -11,7 +11,7 @@ You are ready to use the Google Plus REST API.
 
 ##  How to get a Google Knowledge Graph API key: 
 
-Once you have a key for the Google PLus API (or any other Google API) just enabling more API's on the same key is enough, not need to create more keys.
+Once you have a key for the Google Plus API (or any other Google API) just enabling more API's on the same key is enough, not need to create more keys.
 
 To enable the API you want:
 
