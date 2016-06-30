@@ -29,7 +29,7 @@ You are ready to use the Google Knowledge Graph API with the same key you create
 3. Click on "Register" and fill the form.
 4. Check your e-mail inbox and confirm your subscription.
 
-#To get the key:
+To get the key:
 
 5. Repeat steps 1 and 2.
 6. Log-in with your email and password.
