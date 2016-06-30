@@ -21,3 +21,20 @@ To enable the API you want:
 4. Click on ENABLE.
 
 You are ready to use the Google Knowledge Graph API with the same key you created initially.
+
+##  How to get a OCCRP (Organized Crime and Corruption Report Prooject) API key: 
+
+1. Go to the [OCCRP Data Homepage](https://data.occrp.org/).
+2. Click on "Sign in" at the top-right corner.
+3. Click on "Register" and fill the form.
+4. Check your e-mail inbox and confirm your subscription.
+
+### To get the key:
+
+5. Repeat steps 1 and 2.
+6. Log-in with your email and password.
+7. In the top-rigth corner click on "Settings".
+8. Copy/paste the API Key.
+
+You are ready to use the Google Knowledge Graph API with the same key you created initially.
+
